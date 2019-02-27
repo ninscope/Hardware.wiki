@@ -7,3 +7,5 @@ Start with positioning the interface board.
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_2.png)
 
 Insert the image board next to it in the second sleeve position.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_3.png)
