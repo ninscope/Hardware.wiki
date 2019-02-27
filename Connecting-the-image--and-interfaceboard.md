@@ -1,1 +1,9 @@
-After connecting the coax cable to the correct pad you can connect the image board to the interface board. To fix the PCB's you need to costum made tools and a parallel clip
+After connecting the coax cable to the correct pad you can connect the image board to the interface board. To fix the PCB's you need two meshing blocks with two sleeves and a Parallel Clamp.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_1.png)
+
+Start with positioning the interface board.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_2.png)
+
+
