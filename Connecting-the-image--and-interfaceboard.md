@@ -4,7 +4,7 @@ After connecting the coax cable to the correct pad you can connect the image boa
 
 Start with positioning the interface board.
 
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_2-e1551279414412.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_2.png)
 
 Insert the image board next to it in the second sleeve position.
 
