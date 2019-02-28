@@ -26,6 +26,13 @@ Turn your clamp 180 degrees and solder the other side. 4 Contacts.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_7.png)
 
+Now you can remove the PCB's out of the messing blocks. Clamp the PCB's and solder the wire side like this.
+(see picture ). Don't solder the DOUT0 and DOUT1 contacts.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_8.png)
+
+Turn your clamp 180 degrees and solder the contacts like this ( see picture ).
+
 
 
 
