@@ -36,5 +36,7 @@ Don't solder the M1 contact.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_9.png)
 
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_10.png)
+
 
 
