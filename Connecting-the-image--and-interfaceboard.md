@@ -10,3 +10,22 @@ Insert the image board next to it in the second sleeve position.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_3-e1551340474219.png)
 
+Solder a wire with thickness of ~0.25 on the side of the image board.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_4.png)
+
+Solder the other end to the interface board and cut the wire with a tweezer cutter close to the board.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_5.png)
+
+Solder the rest of the contacts. Clean the connection with flux remover.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_6.png)
+
+Turn your clamp 180 degrees and solder the other side. 4 Contacts.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_7.png)
+
+
+
+
