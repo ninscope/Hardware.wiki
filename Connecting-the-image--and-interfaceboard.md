@@ -33,6 +33,7 @@ Now you can remove the PCB's out of the messing blocks. Clamp the PCB's and sold
 
 Turn your clamp 180 degrees and solder the contacts like this ( see picture ).
 
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/02/PCB_assembly_9.png)
 
 
 
