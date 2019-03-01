@@ -2,7 +2,7 @@ Strip the isolation of the 36AWG (9436 WH033 Alpha wire) with a Swann-Morton bla
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/WireLED_1.png)
 
-Separate the core from the outer wires and bind the together. Solder them.
+Separate the core from the outer wires and bind them together. Solder them.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/WireLED_3.png)
 
