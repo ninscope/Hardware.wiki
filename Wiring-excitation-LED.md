@@ -18,10 +18,10 @@ Remove the silicon lens of the LED. Make sure you don't damage the LED die.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/WireLED_6.png)
 
-
-
-![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/WireLED_7.png)
+Turn the LED 180 degrees and solder the pads of the LED.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/WireLED_8.png)
+
+Solder the core on the left pad and the shield to the right. ( see Picture )
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/WireLED_9.png)
