@@ -26,4 +26,17 @@ Solder the core on the left pad and the shield to the right. ( see Picture )
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/WireLED_9.png)
 
+Give a tip of glue ( epoxy ) on the wires to strength the connection.
+
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/WireLED_10.png)
+
+Saw the Mill-Max connector for 2 positions with a fretsaw.
+And connect it to the same type of wire as the LED.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/WireLED_11.png)
+
+Put a short piece of heatshrink ( 1.0/0.5 ) to the end of the wire near the connector.
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/WireLED_12.png)
+
+
