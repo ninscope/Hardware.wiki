@@ -2,7 +2,7 @@
 [ [Firmware](https://github.com/ninscope/Firmware/wiki) ]
 [ [Software](https://github.com/ninscope/Software/wiki) ]
 
-Please find assmbly guides in the sidebar.
+Please find assembly guides in the sidebar.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/Ninscope2.png)
 
