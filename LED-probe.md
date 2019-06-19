@@ -10,6 +10,7 @@ You need the following materials and tools.
 
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/SMDholder.png)
+
 SMD holder
 
 
