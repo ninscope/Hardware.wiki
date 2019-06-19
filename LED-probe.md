@@ -8,10 +8,23 @@ You need the following materials and tools.
 - Tape non-permanent.
 - SMD holder.
 - Microscope
+- 850-10-050-10-001101 Mill-Max connector ( split into 2 pin headers )
 
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/SMDholder.png)
 
 SMD holder
+
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/LP1.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/LP2.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/LP3.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/LP4.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/LP5.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/LP6.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/LP7.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/LP8.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/LP9.png)
+![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/LP10.png)
+
 
 
