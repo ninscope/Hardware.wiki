@@ -7,6 +7,7 @@ You need the following materials and tools.
 - alcohol and flux cleaner.
 - Tape non-permanent.
 - SMD holder.
+- Microscope
 
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/SMDholder.png)
