@@ -6,6 +6,6 @@ We use a long screw and extension piece mounted to the baseplate holder to secur
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/MountBaseplateHolder-1.png)
 
-The baseplate uses a set screw to secure the miniscope. The miniscope itself has an extrusion on the housing that fitch inside a notch of the baseplate for added stability.
+The baseplate uses a set screw (M1.6x3, 0.7 Hex, Jeveka B.V., part # 913000100016003)to secure the miniscope. The miniscope itself has an extrusion on the housing that fitch inside a notch of the baseplate for added stability.
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/06/Baseplate-1.png)
