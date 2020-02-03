@@ -2,6 +2,9 @@
 [ [Firmware](https://github.com/ninscope/Firmware/wiki) ]
 [ [Software](https://github.com/ninscope/Software/wiki) ]
 
+***
+
+# Welcome to the NINscope hardware wiki
 
 ![](http://scope.nin.knaw.nl/wp-content/uploads/2020/02/eLife_image.png)
 
