@@ -6,7 +6,8 @@
 
 # Welcome to the NINscope hardware wiki
 
-![](http://scope.nin.knaw.nl/wp-content/uploads/2020/02/eLife_image.png  | width=150)
+<img src="http://scope.nin.knaw.nl/wp-content/uploads/2020/02/eLife_image.png" width="150">
+![](http://scope.nin.knaw.nl/wp-content/uploads/2020/02/eLife_image.png)
 
 ![](https://scope.nin.knaw.nl/wp-content/uploads/2019/03/Ninscope2.png)
 
