@@ -1,1 +1,1 @@
-**Please see the navigation menu on the right for guidelines on how to assemble NINscope.**
+** Use the navigation menu on the right for step-by-step instructions **
