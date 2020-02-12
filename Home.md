@@ -4,9 +4,9 @@
 
 ***
 
-<p align="center"># Welcome to the NINscope hardware wiki
+# Welcome to the NINscope hardware wiki
 
-<img src="http://scope.nin.knaw.nl/wp-content/uploads/2020/02/eLife_image.png" width="200" >
+<p align="center"><img src="http://scope.nin.knaw.nl/wp-content/uploads/2020/02/eLife_image.png" width="200" >
 <img src="https://scope.nin.knaw.nl/wp-content/uploads/2019/03/Ninscope2.png" width="300"></p>
 
 
